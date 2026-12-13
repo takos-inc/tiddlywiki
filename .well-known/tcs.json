@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "tiddlywiki",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "wiki",
+    "notes",
+    "markdown",
+    "knowledge-base"
+  ],
+  "suggestedName": "tiddlywiki",
+  "name": {
+    "ja": "TiddlyWiki",
+    "en": "TiddlyWiki"
+  },
+  "description": {
+    "ja": "ブラウザ上で完結する非線形パーソナル Wiki・ノートアプリです。Markdown やコードハイライト、ブラウザ内ローカル保存（localStorage）、単一 HTML ファイルでのバックアップ書き出しに対応します。",
+    "en": "An open-source non-linear personal web notebook and wiki built from TiddlyWiki5, preloaded with Markdown support, syntax highlighting, browser localStorage persistence, and single-file HTML export."
+  },
+  "badge": {
+    "ja": "すぐ試せる",
+    "en": "Quick start"
+  },
+  "iconUrl": "plugins/tiddlywiki/upgrade/favicon.png"
+}
