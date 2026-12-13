@@ -1,0 +1,10 @@
+{
+  "files": [
+    {
+      "path": "index.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/tiddlywiki/e7eafa44ec91d6ecdf1c3810d87ea8757d047d2c/deploy/takoform-edge-v1/artifacts/assets/index.html",
+      "sha256": "94ebbc5bd433e87ba612236337c4b45ee7b965450176b70b225b4bd1b4b91d44",
+      "mediaType": "text/html"
+    }
+  ]
+}
